@@ -46,13 +46,13 @@ I focus on writing **clean, maintainable, production-ready code** and building s
 
 ## 📊 GitHub Stats  
 
-⚠️ Replace `YOUR_GITHUB_USERNAME` with your actual GitHub username
+⚠️ Replace `priyeshjariwala` with your actual GitHub username
 
-![Priyesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+![Priyesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=priyeshjariwala&show_icons=true&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=priyeshjariwala&layout=compact&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=priyeshjariwala&theme=tokyonight)
 
 ---
 
@@ -96,7 +96,7 @@ Veer Narmad South Gujarat University, Surat
 
 ## 🤝 Let’s Connect  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_PROFILE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/priyesh-jariwala-7a87aa1b2)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyeshjariwala5151@gmail.com)
 
 ---
