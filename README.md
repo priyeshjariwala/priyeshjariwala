@@ -1,110 +1,110 @@
-# 👋 Hi, I'm Priyesh Jariwala  
+<!-- Animated Typing Header -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Hi+I'm+Priyesh+Jariwala;Senior+Full+Stack+Developer;Laravel+%7C+NestJS+%7C+SaaS+Architect;Building+Scalable+Backend+Systems" />
+</p>
 
-### 🚀 Senior Full-Stack Developer | Laravel • NestJS • SaaS Architect  
+<h3 align="center">🚀 Senior Full-Stack Developer | 5+ Years Experience</h3>
 
-📍 Surat, Gujarat, India  
-📧 priyeshjariwala5151@gmail.com  
-💼 Open to Senior Backend / Full-Stack Opportunities  
+<p align="center">
+  📍 Surat, Gujarat, India &nbsp; | &nbsp;
+  💼 Open to Senior Backend / Full-Stack Roles
+</p>
 
 ---
 
 ## 🧠 About Me  
 
-I’m a **Senior Full-Stack Developer with 5+ years of experience** building scalable web applications, backend APIs, and multi-tenant SaaS platforms.
+I am a **Senior Full-Stack Developer** specializing in building scalable SaaS platforms, high-performance APIs, and multi-tenant architectures.
 
-I specialize in:
+🔹 5+ years of hands-on experience  
+🔹 Strong expertise in Laravel & NestJS  
+🔹 System Architecture & Backend Optimization  
+🔹 Payment Gateway & Third-party Integrations  
+🔹 Team Leadership & Code Reviews  
 
-- 🔥 Backend Architecture & System Design  
-- 🏗 Multi-Tenant SaaS Platforms  
-- ⚡ High-Performance REST APIs (Laravel & NestJS)  
-- 💳 Payment Gateway Integrations  
-- 🧩 Complex Database Optimization  
-
-I focus on writing **clean, maintainable, production-ready code** and building systems that scale efficiently.
+I build systems that are **secure, scalable, and production-ready**.
 
 ---
 
 ## 🛠 Tech Stack  
 
-### 💻 Backend  
+### 💻 Backend
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 
-### 🎨 Frontend  
+### 🎨 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### 🗄 Databases  
+### 🗄 Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ---
 
-## 📊 GitHub Stats  
+## 📊 GitHub Analytics  
 
-⚠️ Replace `priyeshjariwala` with your actual GitHub username
+> Replace priyeshjariwala below
 
-![Priyesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=priyeshjariwala&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=priyeshjariwala&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyeshjariwala&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=priyeshjariwala&layout=compact&theme=tokyonight)
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=priyeshjariwala&theme=tokyonight)
+---
+
+## 🏗 What I Build  
+
+✔ Multi-tenant SaaS platforms  
+✔ Scalable REST APIs & Microservices  
+✔ Payment Gateway Integrations (Stripe, PayPal, Razorpay, Mollie)  
+✔ Social Authentication (Google, Facebook, Apple)  
+✔ High-performance database systems  
+✔ Clean architecture backend systems  
 
 ---
 
 ## 🏢 Professional Experience  
 
 ### Senior Full-Stack Developer  
-**UniQualitech | April 2022 – Present**
+**UniQualitech | 2022 – Present**
 
 - Led backend development using Laravel & MySQL  
-- Built scalable multi-tenant SaaS platforms  
+- Built scalable SaaS architectures  
 - Designed REST APIs & microservices  
-- Integrated multiple payment gateways  
 - Mentored developers & conducted code reviews  
-- Improved performance through architectural optimizations  
+- Improved performance through system optimization  
 
 ---
 
-## 🎯 What I’m Currently Working On  
+## 🎯 Current Focus  
 
-- 🔍 Optimizing complex TypeORM queries  
-- 🏗 Designing scalable SaaS backend systems  
-- ⚡ Performance tuning for high-traffic applications  
-- 📦 Clean Architecture & Best Practices in NestJS  
-
----
-
-## 🔗 Integrations Experience  
-
-Stripe • PayPal • Razorpay • Mollie • Payplus  
-Google / Facebook / Apple Authentication  
-Twilio • Mailchimp • Google Maps • Google Analytics  
+🔍 Advanced Query Optimization  
+⚡ Performance Engineering  
+🏗 Scalable Backend Architecture  
+📦 Clean Architecture in NestJS  
 
 ---
 
-## 🎓 Education  
+## 🤝 Connect With Me  
 
-**Bachelor of Computer Applications (BCA)**  
-Veer Narmad South Gujarat University, Surat  
-
----
-
-## 🤝 Let’s Connect  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/priyesh-jariwala-7a87aa1b2)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyeshjariwala5151@gmail.com)
-
----
-
-## 💡 Philosophy  
-
-> Build scalable systems. Write clean code. Deliver real impact.
+<p align="center">
+  <a href="mailto:priyeshjariwala5151@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/priyesh-jariwala-7a87aa1b2/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-⭐ If you like my work, feel free to explore my repositories!
+<h3 align="center">💡 "Build scalable systems. Write clean code. Deliver real impact."</h3>
